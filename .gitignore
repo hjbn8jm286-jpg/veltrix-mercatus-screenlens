@@ -1,0 +1,9 @@
+.build/
+dist/
+.DS_Store
+
+Android/.gradle/
+Android/app/build/
+Android/local.properties
+Android/*.jks
+Android/build/
