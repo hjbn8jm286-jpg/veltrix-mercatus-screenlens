@@ -4,6 +4,7 @@ dist/
 __pycache__/
 *.pyc
 Platform/*.sqlite*
+.genesis-runs/
 
 Android/.gradle/
 Android/app/build/

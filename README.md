@@ -1,4 +1,8 @@
-# 课堂扩屏：macOS 原生原型
+# V-Lens · Genesis 0.0.1
+
+正式工程入口：[Genesis运行与验证](Genesis/README.md)。V-Lens属于Veltrix/VOS，原ClassroomLens捕获能力保留为[V-Capture能力目录](VCapture/README.md)。当前macOS宿主实现与VOS原生适配分别标注；实际端到端验收以本次证据为准。
+
+以下为ClassroomLens历史功能说明。
 
 > 2026-12-04：工程进入 V-Lens 战略转型。当前审计、技术复用、架构、路线、真实验收标准及回滚方案见 [工程重启索引](docs/vlens/README.md)。下文保留历次功能说明，其“最新版本”及“尚未实现”段落仅代表对应历史阶段，不作为当前能力判定。原课堂功能和现有安装版继续保留。
 
