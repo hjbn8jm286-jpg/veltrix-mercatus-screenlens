@@ -7,6 +7,7 @@
 - 原源码快照：`/Users/dangzihao/V-Lens-Recovery/20261204/source/`，166个文件。
 - 完整 Git bundle：`/Users/dangzihao/V-Lens-Recovery/20261204/classroomlens-pre-vlens.bundle`，`git bundle verify`通过。
 - 逐文件 SHA-256：`evidence/baseline-manifest.json`。创建快照后与原项目逐文件比对，差异0。
+- 恢复演练：从独立bundle克隆到 `.../20261204/restore-check/`，166/166文件hash匹配，结果为 `evidence/restore-check.json`。
 - 原未提交仓库元数据保留在：`/Users/dangzihao/V-Lens-Recovery/20261204/original-git-metadata/`。
 
 原目录内Git出现系统读取超时/SIGBUS，故将新仓库元数据放到 `.../20261204/repository.git`，项目 `.git` 是标准 gitdir 指针，`core.worktree` 指回原项目。没有删除旧元数据。正常在原项目使用Git即可；搬迁项目时需同时迁移gitdir，或从bundle重新克隆。独立bundle不依赖这个绝对路径。
